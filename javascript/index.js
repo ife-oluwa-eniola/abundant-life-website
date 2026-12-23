@@ -186,13 +186,7 @@
     });
   }
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") {
-      closeLightbox();
-      if (navToggle && primaryNav) {
-        navToggle.setAttribute("aria-expanded", "false");
-        primaryNav.classList.remove("is-open");
-      }
-    }
+    if (event.key === "Escape") closeLightbox();
   });
 
   const contactForm = document.getElementById("contactForm");
