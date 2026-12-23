@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Abundant Life Assembly</title>
+  <title>Abundant Life Assembly | Epe, Lagos</title>
+  <meta name="description" content="Welcome to Abundant Life Assembly in Epe, Lagos. Join us for worship, prayer, fellowship and community outreach.">
+  <meta name="theme-color" content="#fdfaf4">
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
@@ -12,20 +14,23 @@
 
 <body>
   <!-- NAV -->
-  <nav id="mainNav">
+  <nav id="mainNav" aria-label="Main navigation">
     <a href="#home" class="nav-brand">
       <span class="nav-brand-name">Abundant Life Assembly</span>
       <span class="nav-brand-sub">Lagos, Nigeria · </span>
     </a>
-    <ul class="nav-center">
+    <ul class="nav-center" id="primaryNav" aria-label="Primary">
       <li><a href="#home">Home</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#services">Services</a></li>
       <li><a href="#events">Events</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open navigation menu">
+      <span></span><span></span><span></span>
+    </button>
     <div class="nav-right">
-      <a href="#contact" class="nav-give">Give Online</a>
+      <a href="#contact" class="nav-give">Contact Us</a>
       <a href="#services" class="nav-join">Plan Your Visit</a>
     </div>
   </nav>
@@ -145,15 +150,15 @@
 </p>
 
         <div class="overseer-socials">
-          <a href="#" class="social-btn" aria-label="Facebook">
+          <a href="https://www.facebook.com/thebleedingheartmission" class="social-btn" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
             <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
             Facebook
           </a>
-          <a href="#" class="social-btn" aria-label="Instagram">
+          <a href="https://www.instagram.com/abundantlifeassemblyepehq/" class="social-btn" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="fill:none;width:14px;height:14px;"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
             Instagram
           </a>
-          <a href="#" class="social-btn" aria-label="YouTube">
+          <a href="#messages" class="social-btn" aria-label="Recorded messages">
             <svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#1a1a1a"/></svg>
             YouTube
           </a>
@@ -313,11 +318,10 @@
         <div class="event-body">
           <p class="event-cat">Praise Night</p>
           <h3 class="event-title"> Praise Night 2026</h3>
-          <p class="event-desc">One Night. One Sound. 100% Praise. Join us for an unforgettable evening of worship, music, and spiritual renewal. Dont jut hear about it — be part of the praise that moves heaven and earth.
+          <p class="event-desc">One Night. One Sound. 100% Praise. Join us for an unforgettable evening of worship, music, and spiritual renewal. Don’t just hear about it — be part of the praise that moves heaven and earth.
           </p>
           <div class="event-meta"><span>TBA</span><span class="event-meta-dot"></span></div>
         </div>
-      </div>      
       </div>
     </div>
   </section>
@@ -325,7 +329,7 @@
 <!-- ══════════════════════════════
      4. MESSAGES
 ══════════════════════════════ -->
-<section class="messages-section">
+<section class="messages-section" id="messages">
   <div class="messages-inner">
     <div class="section-header">
       <h2>Messages</h2>
@@ -387,7 +391,7 @@
           </div>
           <div class="message-title">(It is Finished): Prophecy fulfilled 2</div>
           <div class="message-speaker">Pastor Joshua Okerri</div>
-          <audio class="message-audio" controls ">
+          <audio class="message-audio" controls>
             <source src="audio/three.mp3" type="audio/mpeg" />
           </audio>
         </div>
@@ -408,7 +412,7 @@
           </div>
           <div class="message-title">(It is Finished): Prophecy fulfilled 3</div>
           <div class="message-speaker">Bro Nifemi Ojo</div>
-          <audio class="message-audio" controls ">
+          <audio class="message-audio" controls>
             <source src="audio/four.mp3" type="audio/mpeg" />
           </audio>
         </div>
@@ -430,7 +434,7 @@
           </div>
           <div class="message-title">Halleluyah (It is Finished)</div>
           <div class="message-speaker">Pastor Ojo Olukunmi</div>
-          <audio class="message-audio" controls ">
+          <audio class="message-audio" controls>
             <source src="audio/five.mp3" type="audio/mpeg" />
           </audio>
         </div>
@@ -507,7 +511,7 @@
 
     <p class="live-note">
       Can't catch us live? All recorded services are available on our
-      <a href="#">YouTube channel</a> and in the Messages section above.
+      <a href="#messages">Messages section</a> and in the Messages section above.
       Subscribe so you never miss a service.
     </p>
   </div>
@@ -548,105 +552,98 @@
           <div class="thin-rule reveal"></div>
           <p class="section-lead reveal" style="margin-bottom:0">Whether you're searching for community, seeking prayer, or simply curious — our doors and hearts are open.</p>
         </div>
-        <div class="contact-item reveal"><div class="contact-ico">📍</div><div><p class="contact-label">Address</p><p class="contact-val"> 5 Alhaja Oluwakemi Street, Agric, Epe<br />Lagos, Nigeria</p></div></div>
-        <div class="contact-item reveal"><div class="contact-ico">📞</div><div><p class="contact-label">Phone</p><p class="contact-val">+234 8023601390</p></div></div>
-        <div class="contact-item reveal"><div class="contact-ico">✉️</div><div><p class="contact-label">Email</p><p class="contact-val">...</p></div></div>
-        <div class="contact-item reveal"><div class="contact-ico">🕐</div><div><p class="contact-label">Office Hours</p><p class="contact-val">Monday – Friday<br>9:00 AM – 5:00 PM</p></div></div>
-
-<!-- MAP SECTION -->
-<section class="map-section reveal">
-  <div class="map-container">
-    <div class="map-header">
-      <h2>Find Us</h2>
-      <p>We'd love to have you join us for service</p>
-    </div>
-    <div class="map-wrapper">
-      <iframe
-        src="https://maps.google.com/maps?q=5+Alhaja+Oluwakemi+Ogunsanya+Street,+Epe,+Lagos,+Nigeria&t=&z=17&ie=UTF8&iwloc=&output=embed"
-        width="100%"
-        height="100%"
-        style="border:0;"
-        allowfullscreen=""
-        loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade">
-      </iframe>
-    </div>
-    <div class="map-info">
-      <div class="map-info-item">
-        <span class="map-icon">📍</span>
-        <div>
-          <h4>Address</h4>
-          <p>5, Alhaja Oluwakemi Ogunsanya Street, Epe, Lagos State, Nigeria</p>
+        <div class="contact-item reveal">
+          <div class="contact-ico" aria-hidden="true">📍</div>
+          <div><p class="contact-label">Address</p><p class="contact-val">5 Alhaja Oluwakemi Street, Agric, Epe<br>Lagos, Nigeria</p></div>
+        </div>
+        <div class="contact-item reveal">
+          <div class="contact-ico" aria-hidden="true">📞</div>
+          <div><p class="contact-label">Phone</p><p class="contact-val"><a href="tel:+2348023601390">+234 802 360 1390</a></p></div>
+        </div>
+        <div class="contact-item reveal">
+          <div class="contact-ico" aria-hidden="true">✉️</div>
+          <div><p class="contact-label">Email</p><p class="contact-val">Please call us for enquiries.</p></div>
+        </div>
+        <div class="contact-item reveal">
+          <div class="contact-ico" aria-hidden="true">🕐</div>
+          <div><p class="contact-label">Office Hours</p><p class="contact-val">Monday – Friday<br>9:00 AM – 5:00 PM</p></div>
         </div>
       </div>
-      <div class="map-info-item">
-        <span class="map-icon">🕐</span>
-        <div>
-      </div>
-      <div class="map-info-item">
-        <span class="map-icon">✉️</span>
-        <div>
-          <h4>Get Directions</h4>
-          <a href="https://maps.google.com/?q=5+Alhaja+Oluwakemi+Ogunsanya+Street,+Epe,+Lagos,+Nigeria" target="_blank">Open in Google Maps</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-   
-  <div class="map-pin-label">Abundant Life Assembly</div>
 
-      <div class="reveal">
+      <div class="contact-form-wrap reveal">
         <h3 class="form-title">Send Us a Message</h3>
         <p class="form-subtitle">Fill out the form below and a member of our team will get back to you within 24 hours.</p>
-<form id="contactForm" class="form-grid" action="https://formspree.io/f/xjgnbyny" method="POST">
-  <div class="form-row">
-    <div class="field">
-      <label>First Name</label>
-      <input type="text" name="first_name" placeholder="John" required>
-    </div>
-    <div class="field">
-      <label>Last Name</label>
-      <input type="text" name="last_name" placeholder="Doe" required>
-    </div>
-  </div>
-
-  <div class="field">
-    <label>Email Address</label>
-    <input type="email" name="email" placeholder="john@example.com" required>
-  </div>
-
-  <div class="field">
-    <label>Phone Number</label>
-    <input type="tel" name="phone" placeholder="+234 800 000 0000">
-  </div>
-
-  <div class="field">
-    <label>How Can We Help?</label>
-    <select name="topic" required>
-      <option value="">Select a topic...</option>
-      <option value="First-Time Visit">First-Time Visit</option>
-      <option value="General Enquiry">General Enquiry</option>
-      <option value="Prayer Request">Prayer Request</option>
-      <option value="Membership & Joining">Membership & Joining</option>
-      <option value="Volunteering">Volunteering</option>
-      <option value="Giving & Tithes">Giving & Tithes</option>
-      <option value="Counselling">Counselling</option>
-    </select>
-  </div>
-
-  <div class="field">
-    <label>Your Message</label>
-    <textarea name="message" placeholder="Share what's on your heart..." rows="5"></textarea>
-  </div>
-
-  <div class="form-submit">
-    <button type="submit" class="btn-submit" id="submitBtn">Send Message</button>
-    <p class="form-note">We respect your privacy.<br>Your details are kept confidential.</p>
-  </div>
-</form>
+        <form id="contactForm" class="form-grid" action="https://formspree.io/f/xjgnbyny" method="POST">
+          <div class="form-row-2">
+            <div class="field">
+              <label for="firstName">First Name</label>
+              <input id="firstName" type="text" name="first_name" placeholder="John" autocomplete="given-name" required>
+            </div>
+            <div class="field">
+              <label for="lastName">Last Name</label>
+              <input id="lastName" type="text" name="last_name" placeholder="Doe" autocomplete="family-name" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="contactEmail">Email Address</label>
+            <input id="contactEmail" type="email" name="email" placeholder="john@example.com" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="contactPhone">Phone Number</label>
+            <input id="contactPhone" type="tel" name="phone" placeholder="+234 800 000 0000" autocomplete="tel">
+          </div>
+          <div class="field">
+            <label for="contactTopic">How Can We Help?</label>
+            <select id="contactTopic" name="topic" required>
+              <option value="">Select a topic...</option>
+              <option value="First-Time Visit">First-Time Visit</option>
+              <option value="General Enquiry">General Enquiry</option>
+              <option value="Prayer Request">Prayer Request</option>
+              <option value="Membership & Joining">Membership & Joining</option>
+              <option value="Volunteering">Volunteering</option>
+              <option value="Giving & Tithes">Giving & Tithes</option>
+              <option value="Counselling">Counselling</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="contactMessage">Your Message</label>
+            <textarea id="contactMessage" name="message" placeholder="Share what's on your heart..." rows="5" required></textarea>
+          </div>
+          <div class="form-submit">
+            <button type="submit" class="btn-submit" id="submitBtn">Send Message</button>
+            <p class="form-note">We respect your privacy.<br>Your details are kept confidential.</p>
+          </div>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </div>
+
+    <section class="map-section reveal" aria-labelledby="mapHeading">
+      <div class="map-container">
+        <div class="map-header">
+          <h2 id="mapHeading">Find Us</h2>
+          <p>We'd love to have you join us for service</p>
+        </div>
+        <div class="map-wrapper">
+          <iframe
+            title="Map showing Abundant Life Assembly in Epe, Lagos"
+            src="https://maps.google.com/maps?q=5+Alhaja+Oluwakemi+Ogunsanya+Street,+Epe,+Lagos,+Nigeria&t=&z=17&ie=UTF8&iwloc=&output=embed"
+            width="100%" height="100%" style="border:0;"
+            allowfullscreen loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="map-info">
+          <div class="map-info-item">
+            <span class="map-icon" aria-hidden="true">📍</span>
+            <div><h4>Address</h4><p>5 Alhaja Oluwakemi Street, Agric, Epe, Lagos, Nigeria</p></div>
+          </div>
+          <div class="map-info-item">
+            <span class="map-icon" aria-hidden="true">🧭</span>
+            <div><h4>Get Directions</h4><a href="https://maps.google.com/?q=5+Alhaja+Oluwakemi+Ogunsanya+Street,+Epe,+Lagos,+Nigeria" target="_blank" rel="noopener noreferrer">Open in Google Maps</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
   </section>
   <!-- FOOTER -->
   <footer>
@@ -682,7 +679,7 @@
         <ul class="footer-links">
           <li><a href="https://www.facebook.com/thebleedingheartmission">Facebook</a></li>
           <li><a href="https://www.instagram.com/abundantlifeassemblyepehq?igsh=MWw1YzBONWZKYzFhcq==">Instagram</a></li>
-          <li><a href="#">WhatsApp Group</a></li>
+          <li><a href="https://wa.me/2348023601390" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
         </ul>
       </div>
     </div>
@@ -691,7 +688,7 @@
       <div class="footer-socials">
         <a href="https://www.facebook.com/thebleedingheartmission" title="Facebook">f</a>
         <a href="https://www.instagram.com/abundantlifeassemblyepehq?igsh=MWw1YzBONWZKYzFhcq==" title="Instagram">ig</a>
-        <a href="#" title="WhatsApp">✉</a>
+        <a href="https://wa.me/2348023601390" title="WhatsApp" target="_blank" rel="noopener noreferrer">✉</a>
       </div>
     </div>
   </footer>
